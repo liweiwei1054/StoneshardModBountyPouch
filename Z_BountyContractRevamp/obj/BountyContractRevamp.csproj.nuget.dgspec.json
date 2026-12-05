@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\紫晶mod制作\\msl\\ModSources\\Z_BountyContractRevamp\\BountyContractRevamp.csproj": {}
+  },
+  "projects": {
+    "E:\\紫晶mod制作\\msl\\ModSources\\Z_BountyContractRevamp\\BountyContractRevamp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\紫晶mod制作\\msl\\ModSources\\Z_BountyContractRevamp\\BountyContractRevamp.csproj",
+        "projectName": "BountyContractRevamp",
+        "projectPath": "E:\\紫晶mod制作\\msl\\ModSources\\Z_BountyContractRevamp\\BountyContractRevamp.csproj",
+        "packagesPath": "C:\\Users\\毅·毅\\.nuget\\packages\\",
+        "outputPath": "E:\\紫晶mod制作\\msl\\ModSources\\Z_BountyContractRevamp\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\毅·毅\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.33, 6.0.33]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.33, 6.0.33]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[6.0.33, 6.0.33]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.401\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

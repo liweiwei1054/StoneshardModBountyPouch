@@ -1,0 +1,11 @@
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\obj\Debug\net6.0\BountyContractRevamp.csproj.AssemblyReference.cache
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\obj\Debug\net6.0\BountyContractRevamp.GeneratedMSBuildEditorConfig.editorconfig
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\obj\Debug\net6.0\BountyContractRevamp.csproj.CoreCompileInputs.cache
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\obj\Debug\net6.0\BountyContractRevamp.sourcelink.json
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\bin\Debug\net6.0\BountyContractRevamp.deps.json
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\bin\Debug\net6.0\BountyContractRevamp.dll
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\bin\Debug\net6.0\BountyContractRevamp.pdb
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\obj\Debug\net6.0\BountyContractRevamp.dll
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\obj\Debug\net6.0\refint\BountyContractRevamp.dll
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\obj\Debug\net6.0\BountyContractRevamp.pdb
+E:\紫晶mod制作\msl\ModSources\Z_BountyContractRevamp\obj\Debug\net6.0\ref\BountyContractRevamp.dll

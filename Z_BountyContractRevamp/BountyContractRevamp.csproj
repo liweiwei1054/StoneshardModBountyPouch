@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<GenerateDocumentationFile>false</GenerateDocumentationFile>
+		<DocumentationFile></DocumentationFile>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+		<EnableNETAnalyzers>false</EnableNETAnalyzers>
+		<NoWarn>CS8600;CS8602;CS8604;CS8618;CS8625;CS8632</NoWarn>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Reference Include="ModShardLauncher">
+      <HintPath>..\..\ModShardLauncher.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<Reference Include="UndertaleModLib">
+      <HintPath>..\..\UndertaleModLib.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<Reference Include="UndertaleModTool">
+      <HintPath>..\..\UndertaleModTool.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<Reference Include="Mono.Cecil">
+      <HintPath>..\..\Mono.Cecil.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<Reference Include="Mono.Cecil.Pdb">
+      <HintPath>..\..\Mono.Cecil.Pdb.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<Reference Include="Mono.Cecil.Rocks">
+      <HintPath>..\..\Mono.Cecil.Rocks.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+	</ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "tf4x1vc7ChI=",
+  "success": true,
+  "projectFilePath": "E:\\紫晶mod制作\\msl\\ModSources\\Z_BountyContractRevamp\\BountyContractRevamp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\毅·毅\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.33\\microsoft.netcore.app.ref.6.0.33.nupkg.sha512",
+    "C:\\Users\\毅·毅\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.33\\microsoft.windowsdesktop.app.ref.6.0.33.nupkg.sha512",
+    "C:\\Users\\毅·毅\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.33\\microsoft.aspnetcore.app.ref.6.0.33.nupkg.sha512"
+  ],
+  "logs": []
+}
